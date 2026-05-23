@@ -1,0 +1,19 @@
+name: whisper_env
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - python=3.9
+  - pytorch
+  - torchaudio
+  - torchvision
+  - pytorch-cuda=12.1
+  - cudnn==9.1.1.17=cuda12_1
+  - tqdm
+  - numpy
+  - ffmpeg
+  - python-docx
+  - pandas
+  - sympy=1.13.1
+  - hf-xet
+prefix: /raid/ai24mtech14001/miniconda3/envs/whisper_env
